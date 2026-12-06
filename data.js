@@ -91,15 +91,15 @@ const datosComunes = {
       },
     ]
   },
-  hoteles:[ //PENDIENTE
+  hoteles:[ 
     {
       nombre:'',
       direccion:'',
       direccion_colonia:'',
       telefono:'',
       tiempo:'',
-      precio:'',
-      rating:'',
+      precio:'', //desde $2,000 por noche
+      rating:'', 
       ubicacion:''
     },
   ]
@@ -174,14 +174,8 @@ const tipoevento={
     },
     confirmacion: [
       {
-        id: 'general1',
-        label: '',
-        telefono: '',
-        icono:''
-      },
-      {
-        id: 'general2',
-        label: '',
+        id: 'general',
+        label: 'Confirmar Asistencia',
         telefono: '',
         icono:''
       },
