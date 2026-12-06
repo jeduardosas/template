@@ -11,7 +11,7 @@ const datosComunes = {
     lugar:'     ',
     direccion:'',
     direccionCol:'',
-    direccionCd:'.',
+    direccionCd:'',
     ubicacion:'',
 
   },
@@ -35,7 +35,7 @@ const datosComunes = {
     {
       titulo: 'Mesa de Regalos',
       contenido: [
-        { tipo: 'link', url:'https://mesaderegalos.liverpool.com.mx/milistaderegalos/60014600', texto: 'Liverpool' }
+        { tipo: 'link', url:'', texto: '' }
         
       ]
     },
@@ -72,7 +72,7 @@ const datosComunes = {
       },
       {
         id:3,
-        time:'.',
+        time:'',
         name:'',
         icon:''
       },
@@ -98,8 +98,8 @@ const datosComunes = {
       direccion_colonia:'',
       telefono:'',
       tiempo:'',
-      precio:'Desde $1,507 MXN por noche',
-      rating:'4.4',
+      precio:'',
+      rating:'',
       ubicacion:''
     },
   ]
@@ -127,13 +127,13 @@ const tipoevento={
     confirmacion: [
       {
         id: 'novio',
-        label: '',
+        label: 'Confirmar con el Novio',
         telefono: '',
         icono:'novio'
       },
       {
         id: 'novia',
-        label: '',
+        label: 'Confirmar con la Novia',
         telefono: '',
         icono:'novia'
       }
@@ -162,7 +162,7 @@ const tipoevento={
   },
   
   xv:{
-    type:'',
+    type:'xv',
     nombre:'',
     padres:{
       papa:'',
@@ -180,7 +180,7 @@ const tipoevento={
         icono:''
       },
       {
-        id: 'general1',
+        id: 'general2',
         label: '',
         telefono: '',
         icono:''
